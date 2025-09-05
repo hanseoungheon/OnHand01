@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/ThirdPerson/Blueprints/BP_GamePlayAbility.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/ThirdPerson/Blueprints/BPGA_Jump.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/ThirdPerson/Blueprints/BP_Stop_JumpZone.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/NI/ST02BPONEZWXUONIPHBCLX.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/U0/N7TOE9P1BEWMWP1HLWWWFY.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/D4/0Q3L3T0S8NEAYZ5KP5VFEL.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/X8/4FZ8MTCQPX5T666XKI7SGK.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/FW/9OS1WDFIOA3AOU7HOMJER0.uasset",
+				"C:/Users/user/Documents/Unreal Projects/Blueprints/HandsOn1/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/D6/RT1267XQE82AK35L26V8PF.uasset"
+			]
+		}
+	]
+}
